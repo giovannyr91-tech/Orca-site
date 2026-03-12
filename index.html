@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ORCA — Into the Deep</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Crimson+Pro:ital,wght@0,300;0,400;1,300;1,400&family=DM+Mono:wght@300;400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- LOADER -->
+  <div id="loader">
+    <div class="loader-brand">ORCA</div>
+    <div class="loader-track">
+      <div id="loader-bar"></div>
+    </div>
+    <div id="loader-percent">0%</div>
+  </div>
+
+  <!-- FIXED HEADER -->
+  <header class="site-header">
+    <div class="header-logo">ORCA</div>
+    <nav class="header-nav">
+      <a href="#" id="nav-story">Story</a>
+      <a href="#" id="nav-habitat">Habitat</a>
+      <a href="#">Conservation</a>
+    </nav>
+    <button id="sound-toggle" aria-label="Toggle sound">
+      <span class="sound-icon sound-off">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+          <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/>
+          <line x1="23" y1="9" x2="17" y2="15"/>
+          <line x1="17" y1="9" x2="23" y2="15"/>
+        </svg>
+      </span>
+      <span class="sound-icon sound-on" style="display:none">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+          <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/>
+          <path d="M19.07 4.93a10 10 0 0 1 0 14.14"/>
+          <path d="M15.54 8.46a5 5 0 0 1 0 7.07"/>
+        </svg>
+      </span>
+      <span class="sound-label">Sound</span>
+    </button>
+  </header>
+
+  <!-- HERO (standalone 100vh) -->
+  <section class="hero-standalone" id="hero">
+    <div class="hero-content">
+      <span class="section-label">001 / Into the Deep</span>
+      <h1 class="hero-heading">
+        <span class="word">APEX</span>
+        <span class="word">OF THE</span>
+        <span class="word">OCEAN</span>
+      </h1>
+      <p class="hero-tagline">Where intelligence meets the infinite sea</p>
+    </div>
+    <div class="scroll-indicator">
+      <span class="scroll-text">Scroll</span>
+      <div class="scroll-arrow">↓</div>
+    </div>
+  </section>
+
+  <!-- VIDEO (fixed, full viewport, looping) -->
+  <div class="canvas-wrap" id="canvas-wrap">
+    <video id="bg-video" src="orca-live.mp4" autoplay loop muted playsinline></video>
+  </div>
+
+  <!-- DARK OVERLAY -->
+  <div id="dark-overlay"></div>
+
+  <!-- MARQUEE 1 -->
+  <div class="marquee-wrap" id="marquee-1" data-scroll-speed="-28">
+    <div class="marquee-text">ORCA&nbsp;&nbsp;·&nbsp;&nbsp;KILLER WHALE&nbsp;&nbsp;·&nbsp;&nbsp;ORCINUS ORCA&nbsp;&nbsp;·&nbsp;&nbsp;OCEAN APEX&nbsp;&nbsp;·&nbsp;&nbsp;</div>
+  </div>
+
+  <!-- MARQUEE 2 -->
+  <div class="marquee-wrap" id="marquee-2" data-scroll-speed="18">
+    <div class="marquee-text marquee-reverse">INTELLIGENCE&nbsp;&nbsp;·&nbsp;&nbsp;FAMILY&nbsp;&nbsp;·&nbsp;&nbsp;POWER&nbsp;&nbsp;·&nbsp;&nbsp;GRACE&nbsp;&nbsp;·&nbsp;&nbsp;DEPTH&nbsp;&nbsp;·&nbsp;&nbsp;</div>
+  </div>
+
+  <!-- SCROLL CONTAINER -->
+  <div id="scroll-container">
+
+    <!-- SECTION 1: Identity -->
+    <section class="scroll-section section-content align-left"
+             data-enter="4" data-leave="17" data-animation="fade-up">
+      <div class="section-inner">
+        <span class="section-label">001 / Identity</span>
+        <h2 class="section-heading">Built for<br/>Every Ocean</h2>
+        <p class="section-body">Found from Arctic ice to equatorial tropics, orcas have conquered every ocean on Earth. No other apex predator commands such range — or such precision.</p>
+      </div>
+    </section>
+
+    <!-- SECTION 2: History -->
+    <section class="scroll-section section-content align-right"
+             data-enter="14" data-leave="29" data-animation="slide-right">
+      <div class="section-inner">
+        <span class="section-label">002 / History</span>
+        <h2 class="section-heading">Ancient<br/>Rulers</h2>
+        <p class="section-body">Orcas diverged from their ancestors roughly 11 million years ago. Fossil records reveal they once shared the oceans with megalodon — and outlasted them. Ancient mariners called them "whale killers," a name eventually inverted to killer whale. Indigenous Pacific Northwest cultures revered them as spiritual guardians, carving their image into totem poles and weaving them into creation myths.</p>
+      </div>
+    </section>
+
+    <!-- SECTION 3: Intelligence -->
+    <section class="scroll-section section-content align-left"
+             data-enter="19" data-leave="33" data-animation="scale-up">
+      <div class="section-inner">
+        <span class="section-label">003 / Cognition</span>
+        <h2 class="section-heading">Minds as Vast as the Sea</h2>
+        <p class="section-body">Orcas possess the second-largest brain of any animal on Earth relative to body size. They teach, they mourn, they pass culture across generations — a civilization beneath the waves. Each pod speaks a unique dialect of clicks and whistles. Scientists have documented them calling each other by name.</p>
+      </div>
+    </section>
+
+    <!-- SECTION 4: Stats (dark overlay) -->
+    <section class="scroll-section section-stats"
+             data-enter="34" data-leave="48" data-animation="stagger-up">
+      <div class="stats-grid">
+        <div class="stat">
+          <span class="stat-number" data-value="9" data-decimals="1">0</span>
+          <span class="stat-suffix">m</span>
+          <span class="stat-label">Max Length</span>
+          <span class="stat-detail">Males grow up to 9m — longer than a city bus. Females average 7m, making orcas the largest members of the dolphin family.</span>
+        </div>
+        <div class="stat">
+          <span class="stat-number" data-value="90" data-decimals="0">0</span>
+          <span class="stat-suffix">yr</span>
+          <span class="stat-label">Lifespan</span>
+          <span class="stat-detail">Female orcas can live up to 90 years — and remain with their pod for every one of them. Grandmothers actively lead hunts well into old age.</span>
+        </div>
+        <div class="stat">
+          <span class="stat-number" data-value="56" data-decimals="0">0</span>
+          <span class="stat-suffix">kph</span>
+          <span class="stat-label">Top Speed</span>
+          <span class="stat-detail">Bursting to 56 km/h in short sprints, orcas are among the fastest marine mammals. No prey in the ocean can reliably outrun them.</span>
+        </div>
+        <div class="stat">
+          <span class="stat-number" data-value="5700" data-decimals="0">0</span>
+          <span class="stat-suffix">kg</span>
+          <span class="stat-label">Max Weight</span>
+          <span class="stat-detail">The heaviest recorded orca weighed 5,700 kg. Despite this mass, they breach fully out of the water — a display of raw, breathtaking power.</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: Diet -->
+    <section class="scroll-section section-content align-left"
+             data-enter="50" data-leave="58" data-animation="slide-left">
+      <div class="section-inner">
+        <span class="section-label">005 / Diet</span>
+        <h2 class="section-heading">What the<br/>Apex Eats</h2>
+        <p class="section-body">Orca diet varies dramatically by population. Resident orcas eat almost exclusively fish — particularly Chinook salmon. Transient orcas hunt marine mammals: seals, sea lions, dolphins, and even great whales. Offshore populations target sharks, stripping them of their livers with surgical precision. A single adult may consume up to 230 kg of food per day.</p>
+      </div>
+    </section>
+
+    <!-- SECTION 6: Hunting Tactics -->
+    <section class="scroll-section section-content align-right"
+             data-enter="60" data-leave="68" data-animation="slide-right">
+      <div class="section-inner">
+        <span class="section-label">006 / The Hunt</span>
+        <h2 class="section-heading">Coordinated<br/>Predators</h2>
+        <p class="section-body">Orca hunting is a masterclass in cooperative strategy. They carousel-feed to herd fish into tight bait balls. They wave-wash seals off ice floes with synchronized tail slaps. They beach themselves momentarily to snatch sea lions from the shore. Each technique is taught within the pod — culture passed down like a family recipe, refined over generations.</p>
+      </div>
+    </section>
+
+    <!-- SECTION 7: Travel Patterns -->
+    <section class="scroll-section section-content align-left"
+             data-enter="70" data-leave="78" data-animation="rotate-in">
+      <div class="section-inner">
+        <span class="section-label">007 / Migration</span>
+        <h2 class="section-heading">Endless<br/>Voyagers</h2>
+        <p class="section-body">Orcas have no fixed migration routes — they follow food. Some populations travel over 1,400 km in a single journey. Antarctic orcas make rapid round trips to warmer waters, possibly to shed skin. In the Pacific Northwest, resident pods trace the same coastal routes their ancestors followed centuries ago, returning to the same inlets each salmon season like clockwork.</p>
+      </div>
+    </section>
+
+    <!-- SECTION 8: Family -->
+    <section class="scroll-section section-content align-right"
+             data-enter="80" data-leave="88" data-animation="fade-up">
+      <div class="section-inner">
+        <span class="section-label">008 / Society</span>
+        <h2 class="section-heading">Pods of<br/>Permanence</h2>
+        <p class="section-body">Orcas live in matriarchal family units called pods — typically 5 to 30 individuals. Offspring remain with their mothers for life. Post-reproductive females lead their pods for decades, their accumulated knowledge of hunting grounds and prey cycles proving invaluable to younger members. Grandmothers are literally lifesavers.</p>
+      </div>
+    </section>
+
+    <!-- SECTION 9: Conservation -->
+    <section class="scroll-section section-content align-right"
+             data-enter="90" data-leave="100" data-animation="clip-reveal" data-persist="true">
+      <div class="section-inner">
+        <span class="section-label">009 / Future</span>
+        <h2 class="section-heading">A Species Worth Saving</h2>
+        <p class="section-body">Climate change, ocean noise pollution, and collapsing salmon populations threaten orca populations worldwide. The Southern Resident orcas of the Pacific Northwest number fewer than 75 individuals. PCB contamination found in their blubber rivals the most polluted industrial sites on land. Their silence would be our failure.</p>
+      </div>
+    </section>
+
+    <!-- CTA (persists) -->
+    <section class="scroll-section section-cta"
+             data-enter="96" data-leave="100" data-animation="scale-up" data-persist="true">
+      <div class="section-inner">
+        <span class="section-label">005 / Act</span>
+        <h2 class="section-heading cta-heading">Dive<br/>Deeper</h2>
+        <p class="section-body">Join the movement protecting orca habitats across every ocean.</p>
+        <a href="#" class="cta-button">Learn More</a>
+      </div>
+    </section>
+
+  </div><!-- end scroll-container -->
+
+  <!-- STORY MODAL -->
+  <div class="modal" id="modal-story" aria-hidden="true">
+    <div class="modal-backdrop"></div>
+    <div class="modal-panel">
+      <button class="modal-close" aria-label="Close">&times;</button>
+      <span class="section-label">The Story</span>
+      <h2 class="modal-heading">A Legend<br/>of the Deep</h2>
+      <div class="modal-body">
+        <p>Long before humans named them, orcas ruled the oceans. Eleven million years ago, a branch of ancient dolphins grew larger, smarter, and more formidable than anything the sea had produced. They spread into every ocean on Earth — Arctic, Antarctic, tropical, temperate — adapting their diets, their dialects, and their strategies to each environment.</p>
+        <p>Indigenous peoples of the Pacific Northwest knew them as <em>Skana</em> — supernatural beings capable of transforming into wolves on land. The Haida carved their image at the tops of totem poles, the highest honour in their culture. To the Tlingit, killing an orca brought catastrophe. These communities understood, without science, what we are still learning: orcas are beings of extraordinary consequence.</p>
+        <p>In the 20th century, humanity's relationship with orcas fractured. Between 1965 and 1975, dozens were captured for aquarium display — torn from their families, confined to tanks a fraction of the size of their ocean range. The captures sparked protests and eventually legislation. But the damage to wild populations, particularly in the Pacific Northwest, lingered for decades.</p>
+        <p>Today, orcas are symbols of both resilience and fragility. Where prey is abundant and waters are quiet, they thrive. Where salmon runs collapse and ships drown out their calls, they struggle. Their story is, in every sense, also ours — a mirror held up to how we treat the world we share.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- HABITAT MODAL -->
+  <div class="modal" id="modal-habitat" aria-hidden="true">
+    <div class="modal-backdrop"></div>
+    <div class="modal-panel">
+      <button class="modal-close" aria-label="Close">&times;</button>
+      <span class="section-label">The Habitat</span>
+      <h2 class="modal-heading">Every Ocean<br/>Is Home</h2>
+      <div class="modal-body">
+        <p>Orcas are the most widely distributed mammals on Earth after humans. They inhabit every ocean and most seas — from the icy waters of the Arctic and Antarctic to the warm, blue expanse of tropical regions near the equator. No other marine predator claims such breadth of territory.</p>
+        <p><strong>The Pacific Northwest</strong> is home to some of the most studied orca populations in the world. The inside passages of British Columbia and Washington State shelter resident orca pods that return to the same inlets season after season, following Chinook salmon runs with precision born of centuries of memory.</p>
+        <p><strong>Antarctic waters</strong> host at least five distinct orca ecotypes, each specialising in different prey — from fish-hunting Type C orcas beneath the ice, to the fearsome Type A pods that hunt minke whales in open water. The Southern Ocean is arguably the richest orca habitat on the planet.</p>
+        <p><strong>The North Atlantic</strong> population ranges from Iceland to Norway, where herring schools draw large groups of orcas into dramatic carousel-feeding displays — some of the most spectacular hunting behaviours ever filmed.</p>
+        <p>Despite this range, orca habitat is under pressure. Ocean noise from shipping disrupts their echolocation. Prey depletion from overfishing empties their hunting grounds. Toxic pollutants accumulate in the fat of animals at the top of the food chain. Protecting orca habitat means protecting the ocean itself.</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1/dist/lenis.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/ScrollTrigger.min.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
